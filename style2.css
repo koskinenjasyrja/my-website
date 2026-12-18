@@ -357,3 +357,172 @@ img {
         transform: none;
     }
 }
+
+
+/* ========================================
+   WEB3-OPAS
+   ======================================== */
+
+.guide-section {
+    max-width: 850px;
+    margin: 0 auto 45px;
+}
+
+.guide-item {
+    background: #242424;
+    border: 1px solid #383838;
+    border-radius: 6px;
+    margin-bottom: 12px;
+    overflow: hidden;
+}
+
+.guide-item summary {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    padding: 20px 25px;
+    font-size: 18px;
+    font-weight: bold;
+    color: #f2efe6;
+    cursor: pointer;
+    list-style: none;
+    transition: background 0.2s ease;
+}
+
+.guide-item summary::-webkit-details-marker {
+    display: none;
+}
+
+.guide-item summary::after {
+    content: "+";
+    color: #b3a68e;
+    font-size: 25px;
+    font-weight: normal;
+}
+
+.guide-item[open] summary::after {
+    content: "−";
+}
+
+.guide-item summary:hover {
+    background: #303030;
+}
+
+.guide-item summary:focus-visible {
+    outline: 2px solid #b3a68e;
+    outline-offset: -3px;
+}
+
+.guide-item[open] summary {
+    background: #303030;
+    border-bottom: 1px solid #383838;
+    color: #b3a68e;
+}
+
+.guide-content {
+    padding: 25px;
+    color: #cccccc;
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+.guide-content p {
+    margin: 0 0 18px;
+}
+
+.guide-content h3 {
+    color: #b3a68e;
+    margin: 25px 0 10px;
+}
+
+.guide-content ul,
+.guide-content ol {
+    padding-left: 25px;
+    margin: 15px 0 25px;
+}
+
+.guide-content li {
+    margin-bottom: 8px;
+}
+
+.guide-content a {
+    display: inline-block;
+    color: #b3a68e;
+    border-bottom: 1px solid #b3a68e;
+    margin-bottom: 15px;
+    padding-bottom: 3px;
+}
+
+.guide-content a:hover {
+    color: #f2efe6;
+    border-color: #f2efe6;
+}
+
+.guide-coin-image {
+    display: block;
+    width: 100%;
+    max-width: 220px;
+    height: auto;
+    margin: 25px auto;
+    border-radius: 8px;
+}
+
+/* LOHKOKETJUVERKKOJEN VERTAILUTAULUKKO */
+
+.guide-table-wrapper {
+    overflow-x: auto;
+    margin: 10px 0 25px;
+}
+
+.guide-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 15px;
+}
+
+.guide-table th,
+.guide-table td {
+    padding: 12px;
+    text-align: left;
+    border-bottom: 1px solid #383838;
+}
+
+.guide-table th {
+    background: #303030;
+    color: #b3a68e;
+}
+
+.guide-table td {
+    color: #cccccc;
+}
+
+.guide-table tbody tr:hover {
+    background: #2b2b2b;
+}
+
+/* MOBIILINÄKYMÄ */
+
+@media (max-width: 600px) {
+
+    .guide-item summary {
+        padding: 16px;
+        font-size: 16px;
+    }
+
+    .guide-content {
+        padding: 18px;
+        font-size: 15px;
+    }
+
+    .guide-table {
+        font-size: 13px;
+    }
+
+    .guide-table th,
+    .guide-table td {
+        padding: 9px;
+    }
+}
+
+
