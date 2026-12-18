@@ -1,336 +1,166 @@
+
 <!DOCTYPE html>
 <html lang="fi">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Koskinen & Syrjä</title>
+
+    <title>Koskinen &amp; Syrjä</title>
+
+    <meta name="description" content="Koskinen & Syrjä – musiikkia, videoita, NFT-teoksia ja Web3-taidetta.">
+
     <link rel="stylesheet" href="style2.css">
 </head>
 
 <body>
 
-<header class="hero">
-    <h1>Koskinen & Syrjä</h1>
-</header>
+    <!-- YLÄVALIKKO -->
 
-<img src="artisti.jpg" alt="Artisti" class="profile-image">
+    <header class="site-header">
+        <nav class="navigation">
+            <a class="logo" href="index.html">K&amp;S</a>
 
-<h3>Astu K&S‑universumiin</h3> 
+            <div class="nav-links">
+                <a href="musiikki.html">Musiikki</a>
+                <a href="nft.html">NFT</a>
+                <a href="coin.html">K&amp;S Coin</a>
+                <a href="web3.html">Web3</a>
+            </div>
+        </nav>
+    </header>
 
-<p>
-Täältä löydät kaiken mitä teemme - Musan, Videot, Lyriikkavideot, NFT‑teokset ja K&S‑artistikolikon.<br>
-YouTuben lisäksi käytämme muutamaa Web‑3 alustaa, jotka tarjoavat omat tavat kuunnella, katsella ja keräillä musiikkia.<br>
-Voit fiilistellä sisältöä vapaasti – tai mintata ja ostaa musiikkivideoiden NFT‑keräilyversioita OpenSeassa, Manifoldissa ja Zorassa.<br>
-Orcassa pääset tutustumaan yhtyeen omaan K&S‑kryptokolikkoon.
-</p>
+    <main class="container">
 
-<hr class="hr-thin">
+        <!-- ARTISTIN ESITTELY -->
 
-<section class="gallery">
+        <section class="hero">
 
-<h2>Yhteydet & profiilit</h2>
+            <h1>KOSKINEN &amp; SYRJÄ</h1>
 
-<p>
-<a href="https://www.youtube.com/@KoskinenSyrjä" target="_blank">YouTube - kanavamme</a><br>
-<a href="https://x.com/koskinenjasyrja" target="_blank">X</a><br>
-<a href="https://suomi.social/@koskinenjasyrja" target="_blank">Suomi.Social</a><br>
-<a href="https://audius.co/koskinenjasyrja" target="_blank">Audius</a><br>
-</p>
+            <h2>Astu K&amp;S-universumiin</h2>
 
-<hr class="hr-thin">
+            <img class="artist-image"
+                 src="artisti.jpg"
+                 alt="Koskinen ja Syrjä">
 
-<!-- OPENSEA Polygon (OpenSea) – halpa ja helppo NFT‑kauppa  -->
-<h2>NFT‑teokset – OpenSea (Polygon-verkko)</h2>
+            <p class="tagline">
+                MUSIIKKI · VIDEOT · TAIDE · WEB3
+            </p>
 
-<p>
- NFT‑ Musiikkivideot<br>
-<p>
-Klikkaa kuvaketta avataksesi teos suoraan OpenSeassa tai katso osto‑ohjeet painikkeesta.
-  </p>  
-    
-            <a href="https://opensea.io/collection/koskinenjasyrja" style="display: block; margin-bottom: 10px;">OpenSea etusivu Koskinen & Syrjä</a>
+            <p class="intro">
+                Täältä löydät kaiken mitä teemme –
+                musan, videot, lyriikkavideot,
+                NFT-teokset ja K&amp;S-artistikolikon.
+            </p>
 
+        </section>
 
-<button onclick="openPopup('popupOpenSea')" class="info-button">OpenSea-ohjeet</button>
+        <!-- NELJÄ SISÄLTÖLAATIKKOA -->
 
-<div class="gallery-grid">
+        <section class="card-grid">
 
-    <a href="https://opensea.io/item/polygon/0xc53106a67aa664dafe50022e87a0a9d99c29c6ca/19" target="_blank">
-        <img src="NFT_rumapoika.png" class="nft-image" alt="NFT Ruma poika">
-    </a>
+            <a class="content-card" href="musiikki.html">
+                <span class="card-icon" aria-hidden="true">♫</span>
+                <h2>Musiikki &amp; videot</h2>
+                <p>Kuuntele ja katsele</p>
+                <span class="platforms">YouTube · Audius</span>
+            </a>
 
-    <a href="https://opensea.io/item/polygon/0xc53106a67aa664dafe50022e87a0a9d99c29c6ca/3" target="_blank">
-        <img src="NFT_kovajaji.png" class="nft-image" alt="NFT Kova laji">
-    </a>
+            <a class="content-card" href="nft.html">
+                <span class="card-icon" aria-hidden="true">◇</span>
+                <h2>NFT-teokset</h2>
+                <p>Tutustu ja keräile</p>
+                <span class="platforms">OpenSea · Manifold · Zora</span>
+            </a>
 
-    <a href="https://opensea.io/item/polygon/0xc53106a67aa664dafe50022e87a0a9d99c29c6ca/18" target="_blank">
-        <img src="NFT_kaupunginhymy.png" class="nft-image" alt="NFT Kaupungin hymy">
-    </a>
+            <a class="content-card" href="coin.html">
+                <span class="card-icon" aria-hidden="true">◎</span>
+                <h2>K&amp;S Artist Coin</h2>
+                <p>Oma artistikolikkomme</p>
+                <span class="platforms">Solana · Orca</span>
+            </a>
 
-    <a href="https://opensea.io/item/polygon/0xc53106a67aa664dafe50022e87a0a9d99c29c6ca/1" target="_blank">
-        <img src="NFTminajapetteri_.png" class="nft-image" alt="NFT Minä ja Petteri">
-    </a>
+            <a class="content-card" href="web3.html">
+                <span class="card-icon" aria-hidden="true">⌘</span>
+                <h2>Web3-opas</h2>
+                <p>Tutustu Web3-maailmaan</p>
+                <span class="platforms">Ohjeet · Verkkojen vertailu</span>
+            </a>
 
-</div>
+        </section>
 
-<hr class="hr-thin">
+        <!-- YHTEYDET JA PROFIILIT -->
 
-<!-- MANIFOLD Ethereum (Manifold) – premium‑minttaus ja omat älysopimukset -->
-<h2>NFT‑teokset – Manifold (Ethereum-verkko)</h2>
+        <section class="social-section">
 
-<p>
-Minttaa uniikkeja edition‑keräilyversioita musiikkivideoistamme Manifoldissa.<br>
-Klikkaa kuvaketta avataksesi teos suoraan tai katso minttaus‑ohjeet painikkeesta.
-</p>
+            <h2>Yhteydet &amp; profiilit</h2>
 
-            <a href="https://manifold.xyz/@koskinenjasyrja" style="display: block; margin-bottom: 10px;">Manifold etusivu Koskinen & Syrjä</a>
+            <div class="social-links">
 
+                <a href="https://www.youtube.com/@KoskinenSyrj%C3%A4"
+                   target="_blank" rel="noopener noreferrer">
+                    YouTube
+                </a>
 
-<button onclick="openPopup('popupManifold')" class="info-button">Manifold-ohjeet</button>
+                <a href="https://x.com/koskinenjasyrja"
+                   target="_blank" rel="noopener noreferrer">
+                    X
+                </a>
 
-<div class="gallery-grid">
+                <a href="https://suomi.social/@koskinenjasyrja"
+                   target="_blank" rel="noopener noreferrer">
+                    Suomi.Social
+                </a>
 
-    <a href="https://manifold.xyz/@koskinenjasyrja/id/4053348592" target="_blank">
-        <img src="NFTminajapetteri_.png" class="nft-image" alt="NFT Minä ja Petteri">
-    </a>
+                <a href="https://audius.co/koskinenjasyrja"
+                   target="_blank" rel="noopener noreferrer">
+                    Audius
+                </a>
 
-    <a href="https://manifold.xyz/@koskinenjasyrja/id/4052728048" target="_blank">
-        <img src="NFT_kovajaji.png" class="nft-image" alt="NFT Kova laji">
-    </a>
+            </div>
 
-    <a href="https://manifold.xyz/@koskinenjasyrja/id/4049932528" target="_blank">
-        <img src="NFT_kaupunginhymy.png" class="nft-image" alt="NFT Kaupungin hymy">
-    </a>
+        </section>
 
-    <a href="https://manifold.xyz/@koskinenjasyrja/id/4043835632" target="_blank">
-        <img src="NFT_rumapoika.png" class="nft-image" alt="NFT Ruma poika">
-    </a>
+        <!-- YHTEISTYÖKUMPPANIT -->
 
-</div>
+        <section class="partners-section">
 
-<hr class="hr-thin">
+            <h2>Linkkejä</h2>
 
-<!-- ZORA Base (Zora) – nopea ja kevyt edition‑minttaus -->
-<h2> NFT‑teokset – Zora (Base-verkko)  </h2>
-
-<p>
-Katso musiikkivideoita ja keräile edition‑versioita Base‑verkossa Zorassa.<br>
-Klikkaa kuvaketta avataksesi teokset suoraan Zorassa tai katso minttaus‑ohjeet painikkeesta.
-</p>
-
-<p>
-<a href="https://zora.co/@koskinenjasyrja" target="_blank">Zora Koskinen & Syrjä</a>
-</p>
-
-<div style="text-align:center; margin-top: 10px;">
-    <button onclick="openPopup('popupZora')" class="info-button">Zora-ohjeet</button>
-</div>
-
-<div style="text-align:center;">
-    <img src="lataa.svg" alt="QR" class="profile-image">
-</div>
-
-<hr class="hr-thin">
-
-<!-- ORCA -->
-<h2>Artistin oma kryptovaluutta kolikko K&S (Solana coin)</h2>
-
-<p>
-Tutustu yhtyeen omaan K&S‑kryptokolikkoon Orcassa.<br>
-Klikkaa kuvaketta avataksesi kolikon suoraan Orcassa tai katso osto‑ohjeet painikkeesta.
-</p>
-
-<a href="https://www.orca.so/pools/GYzMKA4L8kWANH5A4SAsinbQHa9FFuL3okDrkQfyrSdc" target="_blank">
-    Saatavilla Orcassa
-</a>
-
-<div style="text-align:center;">
-    <a href="https://www.orca.so/pools/GYzMKA4L8kWANH5A4SAsinbQHa9FFuL3okDrkQfyrSdc" target="_blank">
-        <img src="artistcoin.jpg" alt="Artist Coin" class="profile-image">
-    </a>
-</div>
-
-<div style="text-align:center; margin-top: 10px;">
-    <button onclick="openPopup('popupOrca')" class="info-button">Orca-ohjeet</button>
-</div>
-
-<hr class="hr-thin">
-
-<!-- VERKKOVERTAILU MODAL LISÄTTY TÄHÄN -->
-<button id="openNetworks" class="info-btn">Verkkojen vertailu</button>
-
-<div id="networksModal" class="modal">
-  <div class="modal-content ks-style">
-    <span class="close">&times;</span>
-
-    <h2>Verkkojen vertailu: Polygon, Ethereum ja Base</h2>
-
-    <table class="net-table">
-      <tr>
-        <th>Verkko</th>
-        <th>Käyttö sivulla</th>
-        <th>Tyyppi</th>
-        <th>Vahvuudet</th>
-      </tr>
-      <tr>
-        <td><strong>Polygon</strong></td>
-        <td>OpenSea – halpa ja helppo NFT‑kauppa</td>
-        <td>Layer‑2</td>
-        <td>Nopeat ja halvat transaktiot</td>
-      </tr>
-      <tr>
-        <td><strong>Ethereum</strong></td>
-        <td>Manifold – premium‑minttaus</td>
-        <td>Layer‑1</td>
-        <td>Korkea turvallisuus</td>
-      </tr>
-      <tr>
-        <td><strong>Base</strong></td>
-        <td>Zora – edition‑minttaus</td>
-        <td>Layer‑2 (OP Stack)</td>
-        <td>Erittäin halpa ja nopea</td>
-      </tr>
-    </table>
-
-  </div>
-</div>
-<!-- /VERKKOVERTAILU MODAL -->
-
-<BR>
-    
-<h2>Linkkejä</h2>
-
-<p>
-    <a href="https://www.fillaripiano.fi" target="_blank">Aarno Paakkari</a><br>
-    <a href="https://hidas.fi/portfolio/musiikkivideoita" target="_blank">Taiteilijaryhmä H I D A S</a><br>
-    <a href="https://virtalahde.com/" target="_blank">Virtalähde Mastering</a><br>
-    <a href="https://texicallidigital.com/" target="_blank">Texicalli Digital Oy</a>
-</p>
-
-</section>
-
-<footer>
-    © Koskinen & Syrjä
-</footer>
-
-<!-- POP-UP IKKUNAT (alkuperäiset, ei muutettu) -->
-
-<div id="popupOpenSea" class="popup-overlay">
-  <div class="popup-content">
-    <h2>OpenSea – NFT‑teokset (Polygon)</h2>
-    <p>OpenSeassa voit ostaa valmiiksi mintattuja NFT‑keräilykappaleita musiikkivideoistamme. Jokainen teos on Polygon‑verkossa oleva NFT, jonka omistus siirtyy ostajalle.</p>
-
-    <p><strong>Mitä tarvitset ostamiseen:</strong><br>
-    – Kryptolompakon (MetaMask, Coinbase Wallet tms.)<br>
-    – 1 USDC (Polygon‑verkossa), jos teos on maksullinen<br>
-    – Pienen määrän MATICia verkkomaksuihin</p>
-
-    <p><strong>Miten osto toimii:</strong><br>
-    1. Avaa OpenSea‑kokoelmamme.<br>
-    2. Valitse musiikkivideo tai teos.<br>
-    3. Paina “Buy now”.<br>
-    4. Hyväksy Polygon‑verkkomaksu lompakossasi.<br>
-    5. NFT siirtyy automaattisesti lompakkoosi.</p>
-
-    <a href="https://opensea.io/collection/koskinenjasyrja" target="_blank" class="popup-button">Avaa OpenSea</a>
-
-    <button class="close-popup" onclick="closePopup('popupOpenSea')">Sulje</button>
-  </div>
-</div>
-
-
-<div id="popupManifold" class="popup-overlay">
-  <div class="popup-content">
-    <h2>Manifold – Minttaus & keräily (Ethereum)</h2>
-    <p>Manifoldissa voit mintata musiikkivideoidemme edition‑keräilyversioita suoraan Ethereum‑verkkoon. Jokainen minttaus luo uuden NFT‑tokenin, joka siirtyy minttaajan omaan lompakkoon.</p>
-
-    <p><strong>Mitä tarvitset minttaukseen:</strong><br>
-    – Kryptolompakon (MetaMask, Coinbase Wallet tms.)<br>
-    – ETH:ia minttaukseen<br>
-    – Pienen määrän ETH:ia gas‑maksuihin</p>
-
-    <p><strong>Miten minttaus toimii:</strong><br>
-    1. Avaa Manifold‑profiilimme.<br>
-    2. Valitse musiikkivideo tai teos.<br>
-    3. Paina “Mint”.<br>
-    4. Hyväksy Ethereum‑verkkomaksu lompakossasi.<br>
-    5. NFT siirtyy automaattisesti lompakkoosi.</p>
-
-    <a href="https://manifold.xyz/@koskinenjasyrja" target="_blank" class="popup-button">Avaa Manifold</a>
-
-    <button class="close-popup" onclick="closePopup('popupManifold')">Sulje</button>
-  </div>
-</div>
-
-
-<div id="popupOrca" class="popup-overlay">
-  <div class="popup-content">
-    <h2>Orca – Yhtyeen oma K&S‑kryptokolikko (Solana)</h2>
-    <p>Orcassa voit ostaa, vaihtaa ja seurata yhtyeen omaa K&S‑kryptokolikkoa. Kolikko toimii Solana‑verkossa ja sen voi ostaa suoraan Orcan vaihtoalustalla.</p>
-
-    <p><strong>Mitä tarvitset ostamiseen:</strong><br>
-    – Kryptolompakon (Phantom, Solflare tms.)<br>
-    – SOL‑tokeneita (kolikon ostoon)<br>
-    – Pienen määrän SOL:ia verkkomaksuihin</p>
-
-    <p><strong>Miten osto toimii:</strong><br>
-    1. Avaa Orca‑sivu (K&S‑pooli).<br>
-    2. Valitse “Swap”.<br>
-    3. Vaihda SOL → K&S‑kolikko.<br>
-    4. Hyväksy Solana‑verkkomaksu lompakossasi.<br>
-    5. Kolikko siirtyy automaattisesti lompakkoosi.</p>
-
-    <a href="https://www.orca.so/pools/GYzMKA4L8kWANH5A4SAsinbQHa9FFuL3okDrkQfyrSdc" target="_blank" class="popup-button">Avaa Orca</a>
-
-    <button class="close-popup" onclick="closePopup('popupOrca')">Sulje</button>
-  </div>
-</div>
-
-
-<!-- ZORA POPUP -->
-<div id="popupZora" class="popup-overlay">
-  <div class="popup-content">
-    <h2>Zora – Musiikkivideoiden keräily (Base‑verkko)</h2>
-    
-    <p>Zorassa voit ostaa musiikkivideoidemme digitaalisia keräilyversioita Base-verkkoon. Jokainen ostos luo sinulle uniikin digitaalisen teoksen (NFT:n), 
-    joka siirtyy automaattisesti omaan Zora-lompakkoosi. Voit siirtää ostamasi teoksen halutessasi myös muihin lompakkoihisi Zorasta.
-    Jos kirjaudut Zoraan ensimmäistä kertaa, se luo automaattisti sinulle oman sisäisen lompakon.</p>
-
-    <p><strong>Miten ostaminen toimii:</strong></p>
-    <ol>
-      <li>Kirjaudu Zoraan lompakollasi (esim. MetaMask) (selaimen oikea yläkulma) ja valitse Base-verkko.</li>
-      <li>Siirrä Zoraan ETH-valuuttaa Base-verkossa esim. MetaMaskista: Kopioi Zoran oman sisäisen lompakon 0x-alkuinen osoite. Avaa oma MetaMaskisi (varmista, että verkkona on Base) ja lähetä pieni siivu ETH / Base-valuttaa (esim. 1–2 dollaria) tuohon kopioimaasi Zora-osoitteeseen. Zora käyttää pientä määrää ETH-valuuttaa Gas-maksuihin.</li>
-      <li>Valitse haluamasi musiikkivideo Zorassa.</li>
-      <li>Paina ”Buy”: ostopainiketta. Zora käyttää nyt sisäisessä lompakossasi olevia ETH-rahoja siirtomaksun kuittaamiseen.</li>
-    </ol>
-
-    <p><strong>Huom!</strong> Jos sinulla on Zoran sisäisessä lompakossa ennestään ETH-valuttaa, yllä olevaa siirtoa (kohta 2) ei tarvitse tehdä.</p>
-
-    <!-- PAINIKKEET SÄILYTETTY ENNALLAAN -->
-    <a href="https://zora.co/@koskinenjasyrja" target="_blank" class="popup-button">Avaa Zora</a>
-
-    <button class="close-popup" onclick="closePopup('popupZora')">Sulje</button>
-  </div>
-</div>
-
-    
-<script>
-  function openPopup(id) {
-    document.getElementById(id).style.display = "flex";
-  }
-  function closePopup(id) {
-    document.getElementById(id).style.display = "none";
-  }
-
-  /* Verkkovertailu modal */
-  const modal = document.getElementById("networksModal");
-  const btn = document.getElementById("openNetworks");
-  const span = document.getElementsByClassName("close")[0];
-
-  btn.onclick = () => modal.style.display = "block";
-  span.onclick = () => modal.style.display = "none";
-  window.onclick = (e) => { if (e.target == modal) modal.style.display = "none"; }
-</script>
+            <div class="partner-links">
+
+                <a href="https://www.fillaripiano.fi/"
+                   target="_blank" rel="noopener noreferrer">
+                    Aarno Paakkari
+                </a>
+
+                <a href="https://hidas.fi/portfolio/musiikkivideoita"
+                   target="_blank" rel="noopener noreferrer">
+                    Taiteilijaryhmä H I D A S
+                </a>
+
+                <a href="https://virtalahde.com/"
+                   target="_blank" rel="noopener noreferrer">
+                    Virtalähde Mastering
+                </a>
+
+                <a href="https://texicallidigital.com/"
+                   target="_blank" rel="noopener noreferrer">
+                    Texicalli Digital Oy
+                </a>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- ALATUNNISTE -->
+
+    <footer class="site-footer">
+        <p>© Koskinen &amp; Syrjä</p>
+    </footer>
 
 </body>
 </html>
