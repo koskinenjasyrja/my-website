@@ -464,13 +464,27 @@ img {
     border-color: #f2efe6;
 }
 
+
+/* ARTISTIKOLIKKO – PEHMEÄ REUNAHÄIVYTYS */
+
 .guide-coin-image {
     display: block;
     width: 100%;
-    max-width: 220px;
+    max-width: 260px;
     height: auto;
     margin: 25px auto;
-    border-radius: 8px;
+
+    -webkit-mask-image: radial-gradient(
+        ellipse at center,
+        black 55%,
+        transparent 73%
+    );
+
+    mask-image: radial-gradient(
+        ellipse at center,
+        black 55%,
+        transparent 73%
+    );
 }
 
 
